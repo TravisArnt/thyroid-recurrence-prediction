@@ -27,9 +27,6 @@ The CSV is included in `data/` (permitted by the licence). See `data/README.md` 
 - **Metrics:** ROC-AUC, PR-AUC, precision, recall, F1, confusion matrix
 - **Analysis:** error analysis by subgroup and permutation feature importance
 
-## Current Results (draft, Milestone 3)
-
-XGBoost is the current best model (test ROC-AUC 0.904, PR-AUC 0.868, recall 0.77, precision 0.74), but the top models differ by about one patient on a 73-patient test set. See the notebook for the full results table and discussion.
 
 ## Project Structure
 
