@@ -20,7 +20,7 @@ https://archive.ics.uci.edu/dataset/915/differentiated+thyroid+cancer+recurrence
 
 ## Preparation 
 
-Done in `notebooks/01_eda.ipynb` (the CSV itself is never changed): column names are cleaned, duplicates are removed before splitting, and `Response` is excluded because it is assessed at follow-up and leaks the outcome.
+Done in `notebooks/thyroid_recurrence_ml.ipynb` (the CSV itself is never changed): column names are cleaned, duplicates are removed before splitting, and `Response` is excluded because it is assessed at follow-up and leaks the outcome.
 
 ## Limitations
 
