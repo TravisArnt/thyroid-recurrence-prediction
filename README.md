@@ -35,7 +35,7 @@ XGBoost is the current best model (test ROC-AUC 0.904, PR-AUC 0.868, recall 0.77
 
 ```
 data/                  dataset and data README
-notebooks/01_eda.ipynb EDA, preprocessing, modelling, evaluation, error analysis
+notebooks/thyroid_recurrence_ml.ipynb EDA, preprocessing, modelling, evaluation, error analysis
 requirements.txt       package versions
 ```
 
@@ -51,7 +51,7 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Then open `notebooks/01_eda.ipynb` in VS Code or Jupyter, select the `.venv` kernel and choose **Run All**. The notebook reads `../data/thyroid_recurrence.csv`, so run it from the `notebooks/` folder.
+Then open `notebooks/thyroid_recurrence_ml.ipynb` in VS Code or Jupyter, select the `.venv` kernel and choose **Run All**. The notebook reads `../data/thyroid_recurrence.csv`, so run it from the `notebooks/` folder.
 
 **macOS note:** if XGBoost fails to import, install the OpenMP runtime with `brew install libomp`. If you use Anaconda, build the environment with a non-conda Python.
 
